@@ -1,4 +1,33 @@
-.Rproj.user
+# ============================
+# R / RStudio
+# ============================
+.Rproj.user/
 .Rhistory
 .RData
 .Ruserdata
+
+# ============================
+# R Markdown / knitr / blogdown caches
+# ============================
+*_cache/
+cache/
+
+# ============================
+# Hugo / blogdown build output
+# ============================
+public/
+resources/
+.hugo_build.lock
+
+# ============================
+# OS junk
+# ============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================
+# Arquivos temporários / backup
+# ============================
+*.tar.gz
+*~
